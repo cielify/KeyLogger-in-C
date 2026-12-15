@@ -5,6 +5,7 @@
 #include <curl/curl.h>
 #include <cjson/cJSON.h>
 #include <string.h>
+#include <stdlib.h>
 
 #define MAX_MESSAGE_LETTER_WEBHOOK 10
 #define BUF_SIZE 64
